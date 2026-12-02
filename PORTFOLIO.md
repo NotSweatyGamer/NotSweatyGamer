@@ -8,14 +8,14 @@ We investigated whether an offline reinforcement learning policy could forget se
 
 ### My contributions
 
-- Served as lead developer during Project A’s third sprint and documented experiment progress and blockers for the team.
+- Served as lead developer during Project A’s third sprint, co-ordinated technical work and documented experiment progress and blockers. I also wrote the proposal’s risk-management section.
 - Got the FrankaKitchen graphical simulation running locally using MuJoCo and Gymnasium-Robotics. On OzSTAR, I resolved a shared-library issue and ran the trained-policy evaluator over 50 episodes.
 - Configured Python dependencies and Apptainer environments, worked with Slurm jobs and checkpoints, and supported IQL and CQL baseline evaluation.
 - Ran a headless SAPIEN physics test on an OzSTAR A100. The full ManiSkill2 PickCube environment still hit a Vulkan compatibility issue, so the longer TD3+BC training runs were conducted locally.
 - Investigated TD3+BC stability by comparing action scaling, critic loss, Q-value estimates and rollout behaviour. Critic loss and Q-values continued diverging after one million training steps on PickCube.
 - Contributed to the team’s review of trajectory unlearning and backdoor robustness results, including limitations for the final handover.
 
-The project made me more deliberate about how I validate experiments. A saved checkpoint confirms a run completed. Evaluation still has to show what the policy learned.
+This project shaped how I validate experiments. I check simulation behaviour and evaluation metrics alongside training logs, even when a run completes and writes a final checkpoint.
 
 ## Carto
 
